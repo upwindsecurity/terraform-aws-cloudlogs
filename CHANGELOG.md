@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/upwindsecurity/terraform-aws-cloudlogs/compare/v1.5.0...v1.6.0) (2026-12-10)
+
+
+### Features
+
+* support the `ca` Upwind region ([#14](https://github.com/upwindsecurity/terraform-aws-cloudlogs/issues/14)) ([38db125](https://github.com/upwindsecurity/terraform-aws-cloudlogs/commit/38db12507b994f4586fd6e97ad429752add35494))
+
 ## [1.5.0](https://github.com/upwindsecurity/terraform-aws-cloudlogs/compare/v1.4.0...v1.5.0) (2026-11-26)
 
 
