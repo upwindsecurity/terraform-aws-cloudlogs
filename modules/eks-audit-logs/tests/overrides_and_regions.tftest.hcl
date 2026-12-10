@@ -198,6 +198,29 @@ run "au_region_endpoints" {
   }
 }
 
+run "ca_region_endpoints" {
+  command = plan
+
+  variables {
+    upwind_region = "ca"
+  }
+
+  assert {
+    condition     = aws_lambda_function.this.environment[0].variables["baseUrl"] == "https://integration.ca.upwind.io"
+    error_message = "ca region must resolve CA base URL"
+  }
+
+  assert {
+    condition     = aws_lambda_function.this.environment[0].variables["authUrl"] == "https://auth.ca.upwind.io/oauth/token"
+    error_message = "ca region must resolve CA auth URL"
+  }
+
+  assert {
+    condition     = aws_lambda_function.this.environment[0].variables["authAudience"] == "https://integration.ca.upwind.io"
+    error_message = "ca region must resolve CA auth audience"
+  }
+}
+
 run "me_region_endpoints" {
   command = plan
 

@@ -27,7 +27,7 @@ module "upwind_eks_audit_logs" {
   upwind_integration_client_id     = "your-client-id"
   upwind_integration_client_secret = "your-client-secret"
 
-  # upwind_region = "eu"          # us (default), eu, me, ap or au
+  # upwind_region = "eu"          # us (default), eu, me, ap, au or ca
   # cluster_names = ["prod-1"]    # empty = every audit-enabled cluster in the region
 }
 ```
